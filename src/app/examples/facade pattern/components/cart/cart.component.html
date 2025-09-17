@@ -1,0 +1,10 @@
+<h3>Cart Items</h3>
+    <ul>
+      @for (item of cartItems; track $index) {
+      <li>
+        {{ item.name }} - {{ item.quantity }} x ${{ item.price }}
+        <button (click)="removeItem(item.id)">Remove</button>
+      </li>
+      }
+    </ul>
+    <button (click)="clear()">Clear Cart</button>
